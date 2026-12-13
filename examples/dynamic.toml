@@ -1,0 +1,9 @@
+name = "kleiden-dynamic"
+network_file = "data/network.net.xml"
+route_file = "data/routes.rou.xml"
+partitions = 2
+partition_method = "kleiden"
+partition_seed = 42
+enable_rebalance = true
+rebalance_interval = 32
+session_root = "runs"

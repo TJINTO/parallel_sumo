@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parallel-sumo-open"
+version = "0.1.0"
+description = "KLeiden network partitioning and distributed microscopic traffic simulation with SUMO and MPI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+  "eclipse-sumo==1.21.0",
+  "libsumo==1.21.0",
+  "sumolib==1.21.0",
+  "traci==1.21.0",
+  "igraph==1.0.0",
+  "leidenalg==0.11.0",
+  "mpi4py>=3.1",
+  "networkx>=3.0",
+  "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.urls]
+Repository = "https://github.com/TJINTO/parallel_sumo"
+Paper = "https://doi.org/10.1016/j.tre.2025.104625"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+parallel-sumo = "parallel_sumo_open.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+parallel_sumo_open = ["map.view.xml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

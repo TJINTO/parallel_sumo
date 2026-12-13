@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+type: software
+title: "parallel_sumo"
+version: 0.1.0
+authors:
+  - name: "parallel_sumo contributors"
+repository-code: "https://github.com/TJINTO/parallel_sumo"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A novel distributed parallel simulation method with dynamic partitioning using KLeiden-based community detection"
+  authors:
+    - family-names: Zhu
+      given-names: Hong
+    - family-names: Xie
+      given-names: Xiaolong
+    - family-names: Tang
+      given-names: Keshuang
+    - family-names: Feng
+      given-names: Jialong
+    - family-names: Rao
+      given-names: Weixiong
+  journal: "Transportation Research Part E: Logistics and Transportation Review"
+  year: 2026
+  volume: 207
+  start: 104625
+  doi: "10.1016/j.tre.2025.104625"

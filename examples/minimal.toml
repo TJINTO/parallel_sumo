@@ -1,0 +1,11 @@
+name = "kleiden-static"
+network_file = "data/network.net.xml"
+route_file = "data/routes.rou.xml"
+partitions = 2
+partition_method = "kleiden"
+partition_seed = 42
+enable_rebalance = false
+session_root = "runs"
+output_csv = "distributed_simulation_res_data.csv"
+mpi_exec = "mpiexec"
+sumo_binary = "sumo"

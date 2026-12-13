@@ -1,0 +1,8 @@
+include CITATION.cff
+include datasets/datasets.md
+include docs/reproduction.md docs/runtime.md
+include examples/minimal.toml examples/dynamic.toml
+include examples/data/network.net.xml examples/data/routes.rou.xml
+include tests/*.py
+prune examples/runs
+global-exclude *.py[cod]

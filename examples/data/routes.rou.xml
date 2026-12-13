@@ -1,0 +1,44 @@
+<routes>
+    <route id="east" edges="A0B0 B0C0 C0D0 D0E0 E0F0"/>
+    <route id="west" edges="F1E1 E1D1 D1C1 C1B1 B1A1"/>
+    <vehicle id="east_00" depart="0" route="east"/>
+    <vehicle id="east_01" depart="4" route="east"/>
+    <vehicle id="east_02" depart="8" route="east"/>
+    <vehicle id="east_03" depart="12" route="east"/>
+    <vehicle id="east_04" depart="16" route="east"/>
+    <vehicle id="east_05" depart="20" route="east"/>
+    <vehicle id="east_06" depart="24" route="east"/>
+    <vehicle id="east_07" depart="28" route="east"/>
+    <vehicle id="east_08" depart="32" route="east"/>
+    <vehicle id="east_09" depart="36" route="east"/>
+    <vehicle id="east_10" depart="40" route="east"/>
+    <vehicle id="east_11" depart="44" route="east"/>
+    <vehicle id="east_12" depart="48" route="east"/>
+    <vehicle id="east_13" depart="52" route="east"/>
+    <vehicle id="east_14" depart="56" route="east"/>
+    <vehicle id="east_15" depart="60" route="east"/>
+    <vehicle id="east_16" depart="64" route="east"/>
+    <vehicle id="east_17" depart="68" route="east"/>
+    <vehicle id="east_18" depart="72" route="east"/>
+    <vehicle id="east_19" depart="76" route="east"/>
+    <vehicle id="west_00" depart="180" route="west"/>
+    <vehicle id="west_01" depart="184" route="west"/>
+    <vehicle id="west_02" depart="188" route="west"/>
+    <vehicle id="west_03" depart="192" route="west"/>
+    <vehicle id="west_04" depart="196" route="west"/>
+    <vehicle id="west_05" depart="200" route="west"/>
+    <vehicle id="west_06" depart="204" route="west"/>
+    <vehicle id="west_07" depart="208" route="west"/>
+    <vehicle id="west_08" depart="212" route="west"/>
+    <vehicle id="west_09" depart="216" route="west"/>
+    <vehicle id="west_10" depart="220" route="west"/>
+    <vehicle id="west_11" depart="224" route="west"/>
+    <vehicle id="west_12" depart="228" route="west"/>
+    <vehicle id="west_13" depart="232" route="west"/>
+    <vehicle id="west_14" depart="236" route="west"/>
+    <vehicle id="west_15" depart="240" route="west"/>
+    <vehicle id="west_16" depart="244" route="west"/>
+    <vehicle id="west_17" depart="248" route="west"/>
+    <vehicle id="west_18" depart="252" route="west"/>
+    <vehicle id="west_19" depart="256" route="west"/>
+</routes>
