@@ -1,6 +1,6 @@
 # Reproducing a KLeiden run
 
-This package ports the KLeiden path from the authors' research scripts and adds checks for connectivity, transfers and arrivals. The [paper](https://doi.org/10.1016/j.tre.2025.104625) describes the underlying optimization model. This guide describes the code shipped here.
+This guide covers the KLeiden implementation from the [paper](https://doi.org/10.1016/j.tre.2025.104625) and the checks for connectivity, transfers and arrivals.
 
 ## Algorithm and provenance
 
@@ -54,4 +54,4 @@ Speedup is median native core time divided by median distributed core time. A tr
 
 The included grid is a smoke test. On a separate Nanjing network with 4,578 junctions and eight ranks, the port was checked against the original partition scripts with seed 42. All junction assignments matched for both 200 and 14,400 vehicles. In a separate 200-vehicle run both the static and dynamic paths recorded 200 correct terminal arrivals. These checks used Python 3.9, SUMO 1.21.0, igraph 1.0.0, leidenalg 0.11.0 and MS-MPI. Platform, solver version, random seed and road order can affect the result.
 
-The paper evaluates six networks. This release does not include the original OD matrices, machine calibration, automatic hardware-based selection of the optimal partition count, or scripts to regenerate all tables. Set the partition count explicitly. The examples exercise the algorithms and do not establish the paper's reported maximum speedup or error bounds.
+Set `partitions` in the TOML configuration to choose the number of MPI ranks. The paper evaluates six networks. This release does not include the original OD matrices or scripts to regenerate all tables. The examples exercise the algorithms and do not establish the paper's reported maximum speedup or error bounds.
